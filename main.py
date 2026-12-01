@@ -243,9 +243,9 @@ def draw_robot():
     # blush cheeks
     ellipse(402, 500, 30, 17, BLUSH, 0.55)
     ellipse(622, 500, 30, 17, BLUSH, 0.55)
-    # open smile with a little tongue
-    ellipse(512, 508, 13, 9, (255, 140, 140), 1.0)
-    arc(512, 486, 34, math.pi * 0.15, math.pi * 0.85, INK, 7, 1.0)
+    # open smile with a little tongue, lifted clear of the scarf below
+    ellipse(512, 499, 13, 9, (255, 140, 140), 1.0)
+    arc(512, 477, 34, math.pi * 0.15, math.pi * 0.85, INK, 7, 1.0)
     # ---- scarf ----
     rrect(378, 536, 646, 592, 24, CORAL, 1.0)
     circle(606, 592, 24, CORAL, 1.0)
@@ -257,12 +257,14 @@ def draw_robot():
     thick_line(404, 622, 452, 692, 28, MINT, 1.0)
     thick_line(620, 622, 572, 692, 28, MINT, 1.0)
     # ---- coffee cup, held up front and centre ----
-    # handle (right side)
-    arc(576, 700, 30, -math.pi * 0.45, math.pi * 0.45, CREAM_EDGE, 15, 1.0)
-    arc(576, 700, 30, -math.pi * 0.45, math.pi * 0.45, CREAM, 9, 1.0)
+    # handle (right side): pushed out past the gripping hand so it reads
+    arc(588, 700, 36, -math.pi * 0.45, math.pi * 0.45, CREAM_EDGE, 17, 1.0)
+    arc(588, 700, 36, -math.pi * 0.45, math.pi * 0.45, CREAM, 10, 1.0)
     # cup body
     poly([(452, 648), (572, 648), (560, 772), (464, 772)], CREAM_EDGE, 1.0)
     poly([(458, 652), (566, 652), (556, 766), (468, 766)], CREAM, 1.0)
+    # glossy highlight stripe down the cup's left side
+    poly([(468, 660), (480, 660), (474, 758), (466, 758)], (255, 255, 255), 0.35)
     # teal band with a heart
     poly([(456, 694), (568, 694), (564, 728), (460, 728)], TEAL_BAND, 1.0)
     heart(512, 711, 15, CREAM, 1.0)
